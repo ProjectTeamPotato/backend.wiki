@@ -4,3 +4,7 @@ Spring Boot 2.6.6
 Java 11
 
 Redis
+
+MySQL
+
+MongoDB
