@@ -8,3 +8,9 @@ Redis
 MySQL
 
 MongoDB
+
+Admin Server
+Billing
+Membership
+Booking
+API Gateway
