@@ -1,0 +1,2 @@
+## 결제-주문 트랜잭션 락 고찰
+- https://cluster-taek.tistory.com/entry/%EC%9E%AC%EA%B3%A0-%EC%A3%BC%EB%AC%B8-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%97%90%EC%84%9C%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4
