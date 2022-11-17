@@ -1,9 +1,9 @@
 ## - 공연장 관리 (등록, 읽기, 수정)
 |NAME|URI|HTTP METHOD|
 |------|---|:---:|
-|등록|/hall|post| 
-|수정|/hall/{hall_id}|put|
-|읽기|/hall|get|
+|create|/hall|post| 
+|read|/hall|get|
+|update|/hall/{hall_id}|put|
 
 | TYPE | FIELD NAME | REQUIRED | EXAMPLE |
 |------|---|:---:|---|
@@ -21,9 +21,9 @@
 
 |TYPE|URI|HTTP METHOD|
 |------|---|:---:|
-|등록|/product|post| 
-|수정|/product/{hall_id}|put|
-|읽기|/product|get|
+|create|/product|post| 
+|read|/product|get|
+|update|/product/{hall_id}|put|
 
 |TYPE|FIELD NAME|REQUIRED|EXAMPLE|
 |---|---|:---:|---|
@@ -38,8 +38,8 @@
 
 |TYPE|URI|HTTP METHOD|
 |------|---|:---:|
-|수정|/user/{user_id}|put|## # ### 
-|읽기|/user|get|
+|update|/user/{user_id}|put|## # ### 
+|read|/user|get|
 
 |TYPE|FIELD NAME|REQUIRED|EXAMPLE|
 |---|---|:---:|---|
